@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Mobile Manager",
+  "description": "A mobile-friendly GitHub file manager with zip upload, fast push, folder support, and OAuth login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
